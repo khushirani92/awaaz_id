@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Private School Teacher",
+    "requiredSkills": ["Teaching", "Communication"]
+  },
+  {
+    "id": 2,
+    "title": "Tailor",
+    "requiredSkills": ["Tailoring", "Stitching"]
+  },
+  {
+    "id": 3,
+    "title": "Frontend Developer",
+    "requiredSkills": ["React", "JavaScript"]
+  },
+  {
+    "id": 4,
+    "title": "Driver",
+    "requiredSkills": ["Driving"]
+  }
+]
